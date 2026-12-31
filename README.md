@@ -1,7 +1,7 @@
 # Nota TinyASR mix
 
 - `nota-tinyasr-mix-prompt-2026-12-31.md` — original prompt file.
-- `nota-tinyasr-library-2026-12-31.zip.b64.part00` … `part10` — the original 63MB library zip, base64-encoded and split only because the upload tool cannot send a binary file that large in one piece.
+- `nota-tinyasr-library-2026-12-31.zip.b64.part00` … `part21` — the original 63MB library zip, base64-encoded and split only because the upload tool cannot send a binary file that large in one piece.
 
 Reassemble the exact original zip:
 
